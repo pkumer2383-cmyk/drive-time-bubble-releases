@@ -1,0 +1,11 @@
+# Secrets and signing files (key scan, 2026-12-23)
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.mobileprovision
+*.jks
+*.keystore
+google-services.json
+GoogleService-Info.plist
